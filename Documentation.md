@@ -58,6 +58,8 @@ POST {{host}}api/authentication/login
 
 ## JoinAndBorrow
 
+### Members
+
 ```js
 POST {{host}}api/join-and-borrow
 ```
@@ -122,4 +124,60 @@ GET {{host}}api/join-and-borrow/{loanId}
 	"userId": "0fe4f18d-7784-4e1f-973b-5743cgc7dca",
         "status": 0
 }
+```
+
+```js
+PUT {{host}}api/join-and-borrow/{loanId}
+```
+
+#### Join and Borrow Put Request
+
+```json
+{
+	"loanId": "9651ad1d-bb64-4872-ba61-08db85d82f7f"
+}
+```
+
+#### Join and Borrow Put Response
+
+```js
+403 FORBIDDEN
+```
+
+_Member cannot access the application for other members._
+
+```js
+GET {{host}}api/join-and-borrow/{loanId}
+```
+
+#### Join and Borrow Get Request
+
+```json
+{
+	"loanId": "0001ad1d-0000-0000-ba61-08db85d82f7f"
+}
+```
+
+#### Join and Borrow Get Response
+
+```js
+403 FORBIDDEN
+```
+
+```js
+DELETE {{host}}api/join-and-borrow/{loanId}
+```
+
+#### Join and Borrow Delete Request
+
+```json
+{
+	"loanId": "9651ad1d-bb64-4872-ba61-08db85d82f7f"
+}
+```
+
+#### Join and Borrow Delete Response
+
+```js
+403 FORBIDDEN
 ```
