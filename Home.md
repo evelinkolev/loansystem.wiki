@@ -1,5 +1,10 @@
-**LoanSystem** is an open-source REST API with ASP.NET Core Identity & JSON Web Token made in C# and Entity Framework Core.
-There are three security groups:
-* **Registered user** can submit an application to being underwritten.
-* **Agents** can take a mortgage application into consideration.
-* **Administrators** can do anything when loan is clear to close.
+## There are three security groups
+
+### Registered user
+<p align='left'>can submit an application to being underwritten.</p>
+
+### Agents
+<p align='left'>can take a mortgage application into consideration.</p>
+
+### Administrators
+<p align='left'>can do anything when loan is clear to close.</p>
